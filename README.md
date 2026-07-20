@@ -1,14 +1,23 @@
 <h1 align="center">Hi 👋, I'm Anna Antonyan</h1>
-<h3 align="center">### Aspiring Data Scientist based in Russia 🇷🇺
-</h3>
 
-- 📚 Currently learning Python, SQL, statistics, and machine learning
-- 💻 Building projects to strengthen my data analysis skills
+<h3 align="center">Aspiring Data Scientist from Russia 🇷🇺</h3>
 
-- :mailbox: How to reach me: [![Telegram Badge](https://img.shields.io/badge/-antonyan_anna-blue?style=flat&logo=Telegram&logoColor=white)](https://t.me/antonyan_anna
-) [![Gmail Badge](https://img.shields.io/badge/-Gmail-red?style=flat&logo=Gmail&logoColor=white)](mailto:antonyanannaalekseevna@gmail.com)
+<p align="center">
+  📚 Currently learning Python, SQL, statistics, and machine learning
+</p>
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://kaggle.com/annantonyan" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="annantonyan" height="30" width="40" /></a>
+<p align="center">
+  💻 Building projects to strengthen my data analysis skills
+</p>
+
+<p align="center">
+  <a href="https://t.me/antonyan_anna">
+    <img src="https://img.shields.io/badge/Telegram-antonyan__anna-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram">
+  </a>
+  <a href="mailto:antonyanannaalekseevna@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-Contact_me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail">
+  </a>
+  <a href="https://kaggle.com/annantonyan">
+    <img src="https://img.shields.io/badge/Kaggle-annantonyan-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle">
+  </a>
 </p>
