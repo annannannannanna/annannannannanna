@@ -1,23 +1,46 @@
-<h1 align="center">Hi 👋, I'm Anna Antonyan</h1>
+# Anna Antonyan
 
-<h3 align="center">Aspiring Data Scientist from Russia 🇷🇺</h3>
+**Data Science / Machine Learning / Applied AI**
 
-<p align="center">
-  📚 Currently learning Python, SQL, statistics, and machine learning
-</p>
+---
 
-<p align="center">
-  💻 Building projects to strengthen my data analysis skills
-</p>
+### About
 
-<p align="center">
-  <a href="https://t.me/antonyan_anna">
-    <img src="https://img.shields.io/badge/Telegram-antonyan__anna-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="Telegram">
-  </a>
-  <a href="mailto:antonyanannaalekseevna@gmail.com">
-    <img src="https://img.shields.io/badge/Gmail-Contact_me-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Gmail">
-  </a>
-  <a href="https://kaggle.com/annantonyan">
-    <img src="https://img.shields.io/badge/Kaggle-annantonyan-20BEFF?style=flat-square&logo=kaggle&logoColor=white" alt="Kaggle">
-  </a>
-</p>
+My interests lie at the intersection of data science, mathematical modeling, machine learning and applied artificial intelligence.
+
+I am developing my technical expertise through independent projects, practical research and continuous learning.
+
+### Technical focus
+
+![Python](https://img.shields.io/badge/Python-35383E?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-35383E?style=flat-square)
+![NumPy](https://img.shields.io/badge/NumPy-35383E?style=flat-square&logo=numpy&logoColor=white)
+![SciPy](https://img.shields.io/badge/SciPy-35383E?style=flat-square&logo=scipy&logoColor=white)
+![Git](https://img.shields.io/badge/Git-35383E?style=flat-square&logo=git&logoColor=white)
+
+- Data analysis and statistics
+- Machine learning
+- Mathematical optimization
+- Applied artificial intelligence
+- Software engineering fundamentals
+
+### Selected projects
+
+**[NutriHelp Impact](https://github.com/annannannannanna/nutrihelp)**
+
+A decision support system for food aid planning, budget optimization and risk analysis.
+
+`Python` `FastAPI` `SciPy` `MILP` `REST API`
+
+[Live Demo](https://nutrihelp-impact.onrender.com/) · [Documentation](https://github.com/annannannannanna/nutrihelp#readme)
+
+### Currently learning
+
+- Machine learning algorithms
+- Probability theory and statistics
+- Data engineering fundamentals
+- Software development and testing practices
+
+---
+
+*Building knowledge through practical projects.*
